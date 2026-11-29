@@ -5,7 +5,7 @@
 
 **Developer**
 
-Building and exploring software.
+Student
 
 Artificial Intelligence · Cybersecurity · Mathematics
 
